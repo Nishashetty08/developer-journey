@@ -1,19 +1,27 @@
+
 # My Developer Journey
 
 Hi! I'm Nisha Shetty.
 
 I'm a final-year BCA student aspiring to become a Java Full Stack Developer.
 
-## My Learning Goals
+## Currently Learning
 
-- Java and OOP
+- Java and Object-Oriented Programming
 - SQL and PostgreSQL
 - HTML, CSS and JavaScript
 - Git and GitHub
-- Full Stack Development
+- Full Stack Web Development
+
+## My Goals
+
+- Strengthen my programming fundamentals.
+- Build real-world projects.
+- Improve problem-solving skills.
+- Become a job-ready software developer.
 
 ## My Progress
 
-Documenting my coding practice, projects and learning journey.
+This repository documents my coding practice, projects, and learning journey.
 
 Let's learn, build and grow!
